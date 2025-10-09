@@ -29,6 +29,8 @@ from tradingagents.default_config import DEFAULT_CONFIG
 from cli.models import AnalystType
 from cli.utils import *
 
+import utils.transport
+import utils.session
 console = Console()
 
 app = typer.Typer(

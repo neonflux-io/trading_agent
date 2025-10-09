@@ -3,6 +3,8 @@ from tradingagents.default_config import DEFAULT_CONFIG
 
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Load environment variables from .env file
 load_dotenv()
 
